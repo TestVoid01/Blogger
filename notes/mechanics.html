@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mechanics & Kinematics Notes - PhysicsLab</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-dot"></span>PhysicsLab
+      </a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#simulators">Simulators</a></li>
+          <li><a href="../index.html#notes" class="active">Notes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a href="../index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i> Back to Dashboard
+    </a>
+
+    <div class="notes-container">
+      <div class="notes-header">
+        <h2>Mechanics & Kinematics</h2>
+        <div class="notes-meta">
+          <span><i class="fa-regular fa-calendar"></i> July 18, 2026</span>
+          <span><i class="fa-regular fa-bookmark"></i> Class 11 / JEE / NEET</span>
+          <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+        </div>
+      </div>
+
+      <div class="notes-content">
+        <p>Welcome to the revision notes on Mechanics. In this section, we will review the fundamental equations of motion and derive projectile motion equations. These concepts are key to understanding motion under constant acceleration, such as gravity.</p>
+
+        <h3>1. Equations of Motion (constant acceleration)</h3>
+        <p>If an object moves along a straight line with a constant acceleration \(a\), initial velocity \(u\), final velocity \(v\) at time \(t\), and displacement \(s\), the equations are:</p>
+        
+        <div class="formula-box">
+          <div class="formula-main">v = u + at</div>
+          <div class="formula-explain">1st Equation: Relates velocity and time.</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula-main">s = ut + &frac12;at²</div>
+          <div class="formula-explain">2nd Equation: Relates displacement and time.</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula-main">v² = u² + 2as</div>
+          <div class="formula-explain">3rd Equation: Relates velocity and displacement (independent of time).</div>
+        </div>
+
+        <h3>2. Projectile Motion</h3>
+        <p>When a particle is projected near the Earth's surface with an initial velocity \(u\) at an angle \(\theta\) with the horizontal, it undergoes two-dimensional motion under the constant acceleration of gravity (\(g\)) directed vertically downwards.</p>
+        
+        <ul>
+          <li><strong>Horizontal Component:</strong> Constant velocity motion, \(u_x = u \cos\theta\), and horizontal acceleration \(a_x = 0\).</li>
+          <li><strong>Vertical Component:</strong> Constant acceleration motion, \(u_y = u \sin\theta\), and vertical acceleration \(a_y = -g\).</li>
+        </ul>
+
+        <h4>Important Projectile Formulas</h4>
+        
+        <div class="formula-box">
+          <div class="formula-main">Time of Flight (T) = 2u sin(&theta;) / g</div>
+          <div class="formula-explain">Total time the projectile remains in air.</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula-main">Maximum Height (H) = u² sin²(&theta;) / 2g</div>
+          <div class="formula-explain">Highest vertical position reached by the projectile.</div>
+        </div>
+
+        <div class="formula-box">
+          <div class="formula-main">Horizontal Range (R) = u² sin(2&theta;) / g</div>
+          <div class="formula-explain">Total horizontal distance covered by the projectile. Range is maximum at &theta; = 45&deg;.</div>
+        </div>
+
+        <p style="margin-top: 2rem; padding: 1rem; background: var(--bg-tertiary); border: 1px dashed var(--accent-cyan); border-radius: 8px; text-align: center;">
+          <i class="fa-solid fa-wand-magic-sparkles" style="color: var(--accent-cyan); margin-right: 0.5rem;"></i>
+          <strong>Interactive Learning:</strong> Aap is theory ko practically check kar sakte hain humare simulation me. 
+          <a href="../simulators/projectile.html" style="color: var(--accent-cyan); text-decoration: underline; margin-left: 0.5rem;">Launch Projectile Simulator <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </p>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PhysicsLab. Built for student learning and interactive visualizations.</p>
+  </footer>
+
+</body>
+</html>

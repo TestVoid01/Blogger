@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Pendulum Simulator - PhysicsLab</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-dot"></span>PhysicsLab
+      </a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#simulators" class="active">Simulators</a></li>
+          <li><a href="../index.html#notes">Notes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a href="../index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i> Back to Dashboard
+    </a>
+
+    <h2 class="section-title">Simple Damped Pendulum Simulator</h2>
+
+    <div class="simulator-layout">
+      
+      <!-- Simulation Canvas Area -->
+      <div class="canvas-container">
+        <div class="canvas-header">
+          <div class="canvas-title"><i class="fa-solid fa-gauge-high"></i> Live View</div>
+          <div class="canvas-stats">
+            <div>Time: <span id="stat-time">0.00</span> s</div>
+            <div>Angle: <span id="stat-angle">45.0</span>&deg;</div>
+            <div>Velocity: <span id="stat-vel">0.00</span> rad/s</div>
+          </div>
+        </div>
+        <canvas id="pendulumCanvas" height="450"></canvas>
+      </div>
+
+      <!-- Control Panel -->
+      <div class="control-panel">
+        <h4><i class="fa-solid fa-sliders"></i> Parameters</h4>
+        
+        <!-- Length Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>String Length (L)</span>
+            <span><span class="control-value" id="val-length">2.5</span> m</span>
+          </div>
+          <input type="range" id="param-length" min="1.0" max="5.0" value="2.5" step="0.1">
+        </div>
+
+        <!-- Bob Mass Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>Bob Mass (m)</span>
+            <span><span class="control-value" id="val-mass">2.0</span> kg</span>
+          </div>
+          <input type="range" id="param-mass" min="0.5" max="10.0" value="2.0" step="0.1">
+        </div>
+
+        <!-- Damping Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>Damping / Air Resistance (b)</span>
+            <span><span class="control-value" id="val-damping">0.1</span></span>
+          </div>
+          <input type="range" id="param-damping" min="0.0" max="0.5" value="0.1" step="0.01">
+        </div>
+
+        <!-- Gravity Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>Gravity (g)</span>
+            <span><span class="control-value" id="val-gravity">9.8</span> m/s²</span>
+          </div>
+          <input type="range" id="param-gravity" min="1" max="25" value="9.8" step="0.1">
+        </div>
+
+        <div class="btn-row">
+          <button id="btn-start" class="btn btn-primary"><i class="fa-solid fa-play"></i> Start</button>
+          <button id="btn-reset" class="btn btn-secondary"><i class="fa-solid fa-rotate-right"></i> Reset Angle</button>
+        </div>
+        
+        <div style="margin-top: 1.5rem; font-size: 0.8rem; color: var(--text-muted);">
+          <p><i class="fa-solid fa-circle-info"></i> <strong>Tip:</strong> Drag the bob with your mouse to change the initial angle, then click <strong>Start</strong> to release it!</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PhysicsLab. Built for student learning and interactive visualizations.</p>
+  </footer>
+
+  <script src="pendulum.js"></script>
+</body>
+</html>

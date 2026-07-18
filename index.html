@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Physics Visualiser - Notes & Interactive Simulators</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Add FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-dot"></span>PhysicsLab
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="#simulators">Simulators</a></li>
+          <li><a href="#notes">Notes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Visualise <span>Physics</span> in Real-Time</h1>
+      <p>Apne notes ko padhein, concepts ko samjhein, aur interactive simulators ke jariye unhe real-time me visualize karein!</p>
+    </section>
+
+    <!-- Simulators Section -->
+    <section id="simulators" style="margin-bottom: 5rem;">
+      <h2 class="section-title">Physics Simulators</h2>
+      <div class="grid-container">
+        
+        <!-- Projectile Card -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+          <h3>Projectile Motion</h3>
+          <p>Launch projectiles with custom angles, initial velocities, and gravity parameters. Visualize trajectories, maximum height, and range.</p>
+          <div class="card-footer">
+            <span class="card-tag">Mechanics</span>
+            <a href="simulators/projectile.html" class="btn-link">Launch App <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+
+        <!-- Pendulum Card -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-compass"></i>
+          </div>
+          <h3>Simple Pendulum</h3>
+          <p>Simulate harmonic motion of a pendulum. Adjust bob mass, string length, gravity, and air resistance to study damping effects.</p>
+          <div class="card-footer">
+            <span class="card-tag">Oscillations</span>
+            <a href="simulators/pendulum.html" class="btn-link">Launch App <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Notes Section -->
+    <section id="notes">
+      <h2 class="section-title">Revision Notes & Formulas</h2>
+      <div class="grid-container">
+        
+        <!-- Mechanics Notes Card -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <h3>Mechanics & Kinematics</h3>
+          <p>Revision notes covering equations of motion, projectile formulas, circular motion, Newton's Laws, and energy conservation.</p>
+          <div class="card-footer">
+            <span class="card-tag">Notes</span>
+            <a href="notes/mechanics.html" class="btn-link">Read Notes <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PhysicsLab. Built for student learning and interactive visualizations.</p>
+  </footer>
+
+</body>
+</html>

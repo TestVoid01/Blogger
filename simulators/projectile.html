@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projectile Motion Simulator - PhysicsLab</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="../index.html" class="logo">
+        <span class="logo-dot"></span>PhysicsLab
+      </a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#simulators" class="active">Simulators</a></li>
+          <li><a href="../index.html#notes">Notes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a href="../index.html" class="back-btn">
+      <i class="fa-solid fa-arrow-left"></i> Back to Dashboard
+    </a>
+
+    <h2 class="section-title">Projectile Motion Simulator</h2>
+
+    <div class="simulator-layout">
+      
+      <!-- Simulation Canvas Area -->
+      <div class="canvas-container">
+        <div class="canvas-header">
+          <div class="canvas-title"><i class="fa-solid fa-gauge-high"></i> Live View</div>
+          <div class="canvas-stats">
+            <div>Time: <span id="stat-time">0.00</span> s</div>
+            <div>Range: <span id="stat-range">0.0</span> m</div>
+            <div>Max Height: <span id="stat-height">0.0</span> m</div>
+          </div>
+        </div>
+        <canvas id="projectileCanvas" height="450"></canvas>
+      </div>
+
+      <!-- Control Panel -->
+      <div class="control-panel">
+        <h4><i class="fa-solid fa-sliders"></i> Parameters</h4>
+        
+        <!-- Velocity Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>Initial Velocity (v₀)</span>
+            <span><span class="control-value" id="val-velocity">40</span> m/s</span>
+          </div>
+          <input type="range" id="param-velocity" min="10" max="80" value="40" step="1">
+        </div>
+
+        <!-- Angle Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>Launch Angle (θ)</span>
+            <span><span class="control-value" id="val-angle">45</span>&deg;</span>
+          </div>
+          <input type="range" id="param-angle" min="0" max="90" value="45" step="1">
+        </div>
+
+        <!-- Gravity Control -->
+        <div class="control-group">
+          <div class="control-label">
+            <span>Gravity (g)</span>
+            <span><span class="control-value" id="val-gravity">9.8</span> m/s²</span>
+          </div>
+          <input type="range" id="param-gravity" min="1" max="25" value="9.8" step="0.1">
+        </div>
+
+        <div class="btn-row">
+          <button id="btn-start" class="btn btn-primary"><i class="fa-solid fa-play"></i> Launch</button>
+          <button id="btn-reset" class="btn btn-secondary"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+        </div>
+        
+        <div style="margin-top: 1.5rem; font-size: 0.8rem; color: var(--text-muted);">
+          <p><i class="fa-solid fa-circle-info"></i> <strong>Tip:</strong> Press <strong>Launch</strong> to fire the projectile. You can change values mid-flight or reset to clear the trajectory path.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PhysicsLab. Built for student learning and interactive visualizations.</p>
+  </footer>
+
+  <script src="projectile.js"></script>
+</body>
+</html>
